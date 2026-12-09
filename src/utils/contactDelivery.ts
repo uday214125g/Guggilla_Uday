@@ -134,3 +134,22 @@ export function buildGmailComposeUrl(
   }
   return `https://mail.google.com/mail/?${params.toString()}`;
 }
+
+export function buildClientFallbackReceipt(
+  recipientEmail: string,
+  submission: ValidatedContactSubmission,
+): {
+  email: EmailChannelResult;
+  recipientEmail: string;
+  gmailUrl: string;
+} {
+  return {
+    email: {
+      status: 'needs_config',
+      provider: null,
+      detail: `Ready to email ${recipientEmail} — use Send via Email below.`,
+    },
+    recipientEmail,
+    gmailUrl: buildGmailComposeUrl(recipientEmail, submission),
+  };
+}

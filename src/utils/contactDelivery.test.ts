@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  buildClientFallbackReceipt,
   buildEmailHtml,
   buildEmailPlainText,
   buildGmailComposeUrl,
@@ -84,4 +85,9 @@ test('buildGmailComposeUrl and buildEmailPlainText format Gmail links cleanly', 
   assert.equal(parsed.searchParams.get('su'), '[Portfolio] Interview');
   assert.ok(parsed.searchParams.get('body')?.includes('Jane Recruiter'));
   assert.equal(escapeHtml('A & B'), 'A &amp; B');
+
+  const fallback = buildClientFallbackReceipt('guggilla.uday143@gmail.com', submission);
+  assert.equal(fallback.email.status, 'needs_config');
+  assert.equal(fallback.recipientEmail, 'guggilla.uday143@gmail.com');
+  assert.ok(fallback.gmailUrl.startsWith('https://mail.google.com/mail/?'));
 });

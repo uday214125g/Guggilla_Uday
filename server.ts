@@ -140,6 +140,7 @@ async function startServer() {
   });
 
   app.post('/api/contact', async (req: Request, res: Response) => {
+    res.setHeader('Cache-Control', 'no-store');
     const clientIp = req.ip || 'unknown';
     if (isRateLimited(clientIp)) {
       const payload: ContactApiResponse = {
@@ -171,6 +172,10 @@ async function startServer() {
     };
 
     res.status(200).json(responsePayload);
+  });
+
+  app.use('/api', (_req: Request, res: Response) => {
+    res.status(404).json({ ok: false, error: 'API route not found.' });
   });
 
   const isProd = process.env.NODE_ENV === 'production';

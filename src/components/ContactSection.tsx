@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { AlertCircle, CheckCircle2, ExternalLink, Mail, MapPin, Phone, Send } from 'lucide-react';
 import type { PortfolioProfile } from '../types/portfolio';
 import {
+  buildClientFallbackReceipt,
   buildGmailComposeUrl,
   validateContactPayload,
   type ContactApiResponse,
@@ -87,10 +88,27 @@ export function ContactSection({ profile }: ContactSectionProps) {
     }
 
     setSubmitting(true);
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 6000);
+
+    const finalizeWithReceipt = (nextReceipt: EmailReceipt) => {
+      setReceipt(nextReceipt);
+      setName('');
+      setEmail('');
+      setSubject('');
+      setMessage('');
+      setSpamAnswer('');
+      setChallenge(createChallenge());
+    };
+
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        credentials: 'same-origin',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
         body: JSON.stringify({
           name: validation.data.name,
           email: validation.data.email,
@@ -98,7 +116,14 @@ export function ContactSection({ profile }: ContactSectionProps) {
           message: validation.data.message,
           honeypot,
         }),
+        signal: controller.signal,
       });
+
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        finalizeWithReceipt(buildClientFallbackReceipt(profile.email, validation.data));
+        return;
+      }
 
       const payload = (await res.json()) as ContactApiResponse;
       if (!res.ok || !payload.ok || !payload.email) {
@@ -109,21 +134,15 @@ export function ContactSection({ profile }: ContactSectionProps) {
       }
 
       const recipientEmail = payload.recipientEmail || profile.email;
-      setReceipt({
+      finalizeWithReceipt({
         email: payload.email,
         recipientEmail,
         gmailUrl: payload.gmailUrl || buildGmailComposeUrl(recipientEmail, validation.data),
       });
-
-      setName('');
-      setEmail('');
-      setSubject('');
-      setMessage('');
-      setSpamAnswer('');
-      setChallenge(createChallenge());
     } catch {
-      setErrorMessage('Network error while delivering message. Please try again.');
+      finalizeWithReceipt(buildClientFallbackReceipt(profile.email, validation.data));
     } finally {
+      window.clearTimeout(timeoutId);
       setSubmitting(false);
     }
   };
