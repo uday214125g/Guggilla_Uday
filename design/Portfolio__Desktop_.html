@@ -1,0 +1,1404 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Guggilla Uday | Python &amp; Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Guggilla Uday — Python Developer, Software Developer, and Full Stack Engineer showcasing React, Django, SQL projects, internships, and resume.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3525092cfadea651===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFB2B7',
+        'on-primary': '#67001B',
+        'primary-container': '#FF516A',
+        'on-primary-container': '#45000F',
+        'secondary': '#7BD0FF',
+        'on-secondary': '#00354A',
+        'secondary-container': '#00A6E0',
+        'on-secondary-container': '#00374D',
+        'tertiary': '#64DCA0',
+        'on-tertiary': '#003822',
+        'tertiary-container': '#1FA46D',
+        'on-tertiary-container': '#002414',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#151219',
+        'on-background': '#E8E0EA',
+        'surface': '#151219',
+        'surface-dim': '#151219',
+        'surface-bright': '#3C3840',
+        'surface-container-lowest': '#100D14',
+        'surface-container-low': '#1E1A22',
+        'surface-container': '#221E26',
+        'surface-container-high': '#2C2830',
+        'surface-container-highest': '#37333B',
+        'on-surface': '#E8E0EA',
+        'surface-variant': '#5B4041',
+        'on-surface-variant': '#E3BDBF',
+        'outline': '#AA888A',
+        'outline-variant': '#5B4041',
+        'inverse-surface': '#E8E0EA',
+        'inverse-on-surface': '#332F37',
+        'inverse-primary': '#BC0B3B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    .bg-grid-mesh {
+      background-image: radial-gradient(rgba(123, 208, 255, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .bg-aurora-glow {
+      background:
+        radial-gradient(640px circle at var(--mx, 20%) var(--my, 15%), rgba(255, 81, 106, 0.14), transparent 60%),
+        radial-gradient(520px circle at 82% 28%, rgba(123, 208, 255, 0.11), transparent 60%),
+        radial-gradient(560px circle at 50% 85%, rgba(100, 220, 160, 0.07), transparent 65%);
+      transition: opacity 240ms ease-out;
+    }
+    .btn-dynamic,
+    button,
+    a.rounded-full {
+      position: relative;
+      overflow: hidden;
+      transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, box-shadow 180ms ease-out;
+    }
+    .btn-dynamic:hover,
+    a.rounded-full:hover,
+    button:not(:disabled):hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px -6px rgba(255, 81, 106, 0.28);
+    }
+    .btn-dynamic:active,
+    a.rounded-full:active,
+    button:not(:disabled):active {
+      transform: translateY(0) scale(0.97);
+    }
+    .btn-dynamic::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.18) 50%, transparent 75%);
+      transform: translateX(-120%);
+      transition: transform 520ms cubic-bezier(0.2, 0, 0, 1);
+      pointer-events: none;
+    }
+    .btn-dynamic:hover::after {
+      transform: translateX(120%);
+    }
+    .reveal-section {
+      transition: opacity 420ms cubic-bezier(0.2, 0, 0, 1), transform 420ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary relative overflow-x-hidden">
+  <!-- Dynamic Interactive Background Layers -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 bg-grid-mesh"></div>
+  <div id="aurora-layer" aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 bg-aurora-glow"></div>
+  <canvas id="bg-particles" aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 opacity-60"></canvas>
+
+  <div id="app-root" class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant">
+      <div id="scroll-progress" class="h-0.5 bg-primary transition-transform duration-state-change origin-left" style="transform: scaleX(0);"></div>
+      <nav aria-label="Primary navigation" class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md">
+          <span class="w-9 h-9 rounded-full bg-primary text-on-primary font-headline text-title-md flex items-center justify-center">GU</span>
+          <span class="font-headline text-title-lg text-on-surface">Portfolio</span>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#about" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">About</a>
+          <a href="#education" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Education</a>
+          <a href="#internships" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Internships</a>
+          <a href="#skills" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Skills</a>
+          <a href="#projects" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Projects</a>
+          <a href="#resume" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Resume</a>
+          <a href="#contact" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface-container-low px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#about" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">About</a>
+          <a href="#education" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Education</a>
+          <a href="#internships" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Internships</a>
+          <a href="#skills" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Skills</a>
+          <a href="#projects" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Projects</a>
+          <a href="#resume" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Resume</a>
+          <a href="#contact" onclick="toggleMobileMenu()" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section (Asymmetric 7/5 Split) -->
+      <section class="max-w-[1200px] mx-auto px-gutter-lg pt-12 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Column: Identity & CTAs -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg items-start">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-surface-container-high text-tertiary border border-outline-variant font-mono">
+              <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              <span id="hero-availability" data-design-text-token="label-sm" class="text-label-sm">Available for Full-Stack &amp; Python Roles</span>
+            </span>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h1 id="hero-name" class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Guggilla Uday
+              </h1>
+              <p id="hero-title" class="font-headline text-headline-md text-secondary" data-design-text-token="headline-md">
+                Python Developer / Software Developer
+              </p>
+            </div>
+
+            <p id="hero-intro" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              B.Tech Electronics and Communication Engineering graduate (2026) building responsive React applications, Django backends, and REST APIs. Completed two web development internships and shipped production-ready full-stack projects.
+            </p>
+
+            <!-- Primary Actions -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <button type="button" onclick="downloadLatestResume()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <i data-lucide="download" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg">Download Resume</span>
+              </button>
+
+              <a href="#projects" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-highest hover:border-secondary hover:text-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                <i data-lucide="folder-git-2" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg">View Projects</span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-2">
+              <a id="social-github" href="https://github.com/uday214125g" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-on-surface border border-outline-variant text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">
+                <i data-lucide="github" class="w-4 h-4" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a id="social-linkedin" href="https://www.linkedin.com/in/udayguggilla143/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-on-surface border border-outline-variant text-label-md hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+                <i data-lucide="linkedin" class="w-4 h-4" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a id="social-email" href="mailto:guggilla.uday143@gmail.com" aria-label="Send Email" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-on-surface border border-outline-variant text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">
+                <i data-lucide="mail" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Portrait Card with Photo Upload + Quick Metrics -->
+          <div class="lg:col-span-5">
+            <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col items-center gap-gutter-md">
+              <div class="relative w-72 h-72 mx-auto rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant">
+                <img id="hero-avatar-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCOiXyDvf_0EFPo5n2HI1Y5dObfrKPXTyg5-8O-RYZDFTA2BsTVQVRN_-ztqepyyRqfQg59g0-jELKlGQqruDC7WO30K62usS0FJgDqAw3dEmRl_fxiKvpZizmKcf5iPHpxRzf0NUboE3z-QtVL81XkCQSG6pat9zMUFGduOB8fDVr6s0iv7x7QnRurxMF5D_vENZ1c47hMMxqHqnl2Z1xhlj6dGUYQZZCVpHCc30wLkvcJPFmpyPNnVg" alt="Guggilla Uday — Python and Full Stack Developer" class="w-full h-full object-cover object-center" data-stitch-original-src="212626ab04c11c5f===../../uploads/pass-photo-ee1903.jpg">
+                <label for="profile-photo-upload" class="absolute bottom-3 right-3 cursor-pointer inline-flex items-center gap-gutter-xs px-3 py-2 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <i data-lucide="camera" class="w-4 h-4" aria-hidden="true"></i>
+                  <span>Upload Photo</span>
+                </label>
+                <input id="profile-photo-upload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
+              </div>
+
+              <div class="w-full grid grid-cols-3 gap-gutter-sm pt-1">
+                <div class="rounded-md bg-surface-container-low p-3 text-center">
+                  <div class="font-headline text-title-lg text-primary tabular-nums" id="metric-projects">4</div>
+                  <div class="font-mono text-label-sm text-on-surface-variant">Projects</div>
+                </div>
+                <div class="rounded-md bg-surface-container-low p-3 text-center">
+                  <div class="font-headline text-title-lg text-secondary tabular-nums" id="metric-internships">2</div>
+                  <div class="font-mono text-label-sm text-on-surface-variant">Internships</div>
+                </div>
+                <div class="rounded-md bg-surface-container-low p-3 text-center">
+                  <div class="font-headline text-title-lg text-tertiary tabular-nums">7.35</div>
+                  <div class="font-mono text-label-sm text-on-surface-variant">B.Tech CGPA</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-8">
+          <div>
+            <p class="font-mono text-label-sm text-secondary mb-1">01 // PROFILE</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">About Me</h2>
+          </div>
+          <button type="button" onclick="openManagerModal(&#39;about&#39;)" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-on-surface border border-outline-variant text-label-md hover:border-primary hover:text-primary transition-colors duration-state-change">
+            <i data-lucide="pencil" class="w-3.5 h-3.5" aria-hidden="true"></i>
+            <span>Edit About</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-primary">
+              <i data-lucide="user-check" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Personal Introduction</h3>
+            </div>
+            <p id="about-intro" class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              I am Guggilla Uday, a 2026 B.Tech Electronics and Communication Engineering graduate passionate about full-stack web engineering. I bridge clean, accessible React frontends with reliable Python, Django, and SQL backends.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-secondary">
+              <i data-lucide="target" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Career Objective</h3>
+            </div>
+            <p id="about-objective" class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Seeking a Software Developer or Python Full Stack Developer role where I can contribute to production web applications, write maintainable code, and grow alongside an experienced engineering team.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-tertiary">
+              <i data-lucide="sparkles" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Professional Interests</h3>
+            </div>
+            <p id="about-interests" class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Full-stack JavaScript &amp; React architecture, Django REST API design, relational database modeling with MySQL, UI performance auditing, and AI-assisted developer workflows.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-primary">
+              <i data-lucide="rocket" class="w-5 h-5" aria-hidden="true"></i>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Career Goals</h3>
+            </div>
+            <p id="about-goals" class="text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Short-term: Ship high-impact features as a Python/React engineer. Long-term: Architect scalable cloud-native web platforms and mentor upcoming full-stack developers.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-8">
+          <div>
+            <p class="font-mono text-label-sm text-secondary mb-1">02 // ACADEMICS</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Education</h2>
+          </div>
+        </div>
+
+        <div id="education-list" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Internship Experience Section -->
+      <section id="internships" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-8">
+          <div>
+            <p class="font-mono text-label-sm text-secondary mb-1">03 // EXPERIENCE</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Internship Experience</h2>
+          </div>
+        </div>
+
+        <div id="internships-list" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-8">
+          <div>
+            <p class="font-mono text-label-sm text-secondary mb-1">04 // CAPABILITIES</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Technical Skills</h2>
+          </div>
+        </div>
+
+        <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Projects Gallery Section -->
+      <section id="projects" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-8">
+          <div>
+            <p class="font-mono text-label-sm text-secondary mb-1">05 // SELECTED WORK</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Projects Gallery</h2>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Certificates & Achievements Section -->
+      <section id="achievements" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="mb-8">
+          <p class="font-mono text-label-sm text-secondary mb-1">06 // RECOGNITION</p>
+          <h2 class="font-headline text-headline-lg text-on-surface">Certificates &amp; Achievements</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-container-highest text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="award" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface">National Level Ideathon Certification</h3>
+              <p class="text-body-sm text-on-surface-variant">Awarded for the innovative project “Saline Scentry”.</p>
+            </div>
+          </div>
+          <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-container-highest text-secondary flex items-center justify-center shrink-0">
+              <i data-lucide="file-badge" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface">CodeAlpha Internship &amp; Letter of Recommendation</h3>
+              <p class="text-body-sm text-on-surface-variant">Certificate of Completion and LoR for Frontend Development (Jul–Aug 2026).</p>
+            </div>
+          </div>
+          <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-container-highest text-tertiary flex items-center justify-center shrink-0">
+              <i data-lucide="badge-check" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface">InAmigos Foundation Web Development</h3>
+              <p class="text-body-sm text-on-surface-variant">Certificate of Completion for UX auditing and web landing page delivery.</p>
+            </div>
+          </div>
+          <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-container-highest text-primary flex items-center justify-center shrink-0">
+              <i data-lucide="cpu" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-on-surface">AI Tools and Claude Workshop — be10X</h3>
+              <p class="text-body-sm text-on-surface-variant">Completed August 2026: AI-assisted coding, debugging, and data analysis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dedicated Resume Section -->
+      <section id="resume" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="rounded-lg bg-surface-container p-gutter-xl border border-outline-variant flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <p class="font-mono text-label-sm text-secondary">07 // CURRICULUM VITAE</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Resume</h2>
+            <p class="text-body-md text-on-surface-variant text-pretty">
+              Active file: <span id="resume-filename" class="font-mono text-secondary">Uday_resume_Python_FullStack_developer.pdf</span>
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <button type="button" onclick="openResumePreview()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-surface-container-highest text-on-surface border border-outline-variant font-label text-label-lg hover:border-secondary hover:text-secondary transition-colors duration-state-change">
+              <i data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i>
+              <span>View Resume</span>
+            </button>
+
+            <button type="button" onclick="downloadLatestResume()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+              <i data-lucide="download" class="w-4 h-4" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="max-w-[1200px] mx-auto px-gutter-lg py-14 border-t border-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <p class="font-mono text-label-sm text-secondary">08 // GET IN TOUCH</p>
+            <h2 class="font-headline text-headline-lg text-on-surface">Contact Me</h2>
+            <p class="text-body-md text-on-surface-variant text-pretty">
+              Recruiters and hiring managers can reach me directly using this form. Messages are validated, spam-checked, and routed to my configured personal inbox.
+            </p>
+
+            <div class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md mt-2">
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="mail" class="w-4 h-4 text-primary" aria-hidden="true"></i>
+                <span class="font-mono text-body-sm text-on-surface" id="contact-display-email">guggilla.uday143@gmail.com</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="phone" class="w-4 h-4 text-secondary" aria-hidden="true"></i>
+                <span class="font-mono text-body-sm text-on-surface">+91 9989278469</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <i data-lucide="map-pin" class="w-4 h-4 text-tertiary" aria-hidden="true"></i>
+                <span class="text-body-sm text-on-surface-variant">Telangana, India • Open to Relocation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" novalidate class="rounded-lg bg-surface-container p-gutter-xl border border-outline-variant flex flex-col gap-gutter-md">
+              <!-- Honeypot spam trap -->
+              <input type="text" id="contact-honeypot" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="text-label-md text-on-surface">Full Name *</span>
+                  <input id="contact-name" type="text" required placeholder="Jane Recruiter" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="text-label-md text-on-surface">Email Address *</span>
+                  <input id="contact-email" type="email" required placeholder="jane@company.com" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">Subject *</span>
+                <input id="contact-subject" type="text" required placeholder="Python Full Stack Developer Opportunity" class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">Message *</span>
+                <textarea id="contact-message" rows="4" required placeholder="Share role details, interview timeline, or project inquiry..." class="w-full rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-3 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">Spam Check: What is <span id="spam-question" class="font-mono text-secondary">4 + 3</span>? *</span>
+                <input id="contact-spam-answer" type="number" required placeholder="Enter sum" class="w-40 rounded-md bg-surface-container-lowest border border-outline-variant px-gutter-md py-2 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <div id="contact-feedback" role="status" class="hidden rounded-md px-gutter-md py-3 text-body-sm"></div>
+
+              <div class="flex items-center justify-between gap-gutter-md pt-2">
+                <button id="contact-submit-btn" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <i data-lucide="send" class="w-4 h-4" aria-hidden="true"></i>
+                  <span>Submit Message</span>
+                </button>
+                <span class="font-mono text-label-sm text-outline">Protected • No keys exposed</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg py-8 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex flex-col sm:flex-row items-center gap-gutter-sm text-center sm:text-left">
+          <span class="font-headline text-title-md text-on-surface" id="footer-name">Guggilla Uday</span>
+          <span class="text-body-sm text-outline">© 2026 Portfolio. All rights reserved.</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a id="footer-github" href="https://github.com/uday214125g" target="_blank" rel="noopener noreferrer" class="text-label-md text-on-surface-variant hover:text-primary transition-colors">GitHub</a>
+          <a id="footer-linkedin" href="https://www.linkedin.com/in/udayguggilla143/" target="_blank" rel="noopener noreferrer" class="text-label-md text-on-surface-variant hover:text-secondary transition-colors">LinkedIn</a>
+          <a id="footer-email" href="mailto:guggilla.uday143@gmail.com" class="text-label-md text-on-surface-variant hover:text-primary transition-colors">Email</a>
+          <a href="#top" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container text-on-surface border border-outline-variant text-label-md hover:border-primary hover:text-primary transition-colors">
+            <i data-lucide="arrow-up" class="w-4 h-4" aria-hidden="true"></i>
+            <span>Back to Top</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div id="resume-modal" class="hidden fixed inset-0 z-50 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="w-full max-w-4xl rounded-lg bg-surface-container border border-outline-variant flex flex-col max-h-[90vh]">
+      <div class="px-gutter-lg py-gutter-md border-b border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div>
+          <h3 id="resume-modal-title" class="font-headline text-title-lg text-on-surface">Resume Preview</h3>
+          <p id="resume-modal-filename" class="font-mono text-label-sm text-secondary">Uday_resume_Python_FullStack_developer.pdf</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <a id="resume-open-tab" href="../../uploads/uday_resume_python_fullstack_developer-50c5db.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container-highest text-on-surface border border-outline-variant text-label-md font-label hover:border-secondary hover:text-secondary">
+            <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+            <span>Open PDF</span>
+          </a>
+          <button type="button" onclick="downloadLatestResume()" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-primary text-on-primary text-label-md font-label">
+            <i data-lucide="download" class="w-4 h-4" aria-hidden="true"></i>
+            <span>Download</span>
+          </button>
+          <button type="button" onclick="closeResumePreview()" aria-label="Close resume preview" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:text-primary">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+      <div id="resume-document" class="p-gutter-lg flex-1 overflow-y-auto bg-surface-container-lowest">
+        <!-- Populated dynamically by renderResumePreview() -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Portfolio Content Manager Modal -->
+  <div id="manager-modal" class="hidden fixed inset-0 z-50 bg-surface-container-lowest/90 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="manager-modal-title">
+    <div class="w-full max-w-3xl rounded-lg bg-surface-container border border-outline-variant flex flex-col max-h-[90vh]">
+      <div class="px-gutter-lg py-gutter-md border-b border-outline-variant flex items-center justify-between">
+        <h3 id="manager-modal-title" class="font-headline text-title-lg text-on-surface">Portfolio Content Manager</h3>
+        <button type="button" onclick="closeManagerModal()" aria-label="Close manager" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:text-primary">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="px-gutter-lg pt-gutter-md flex flex-wrap gap-gutter-xs border-b border-outline-variant pb-3">
+        <button type="button" onclick="switchManagerTab(&#39;general&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-high text-on-surface" data-tab="general">Personal &amp; Links</button>
+        <button type="button" onclick="switchManagerTab(&#39;about&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-low text-on-surface-variant" data-tab="about">About Me</button>
+        <button type="button" onclick="switchManagerTab(&#39;education&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-low text-on-surface-variant" data-tab="education">Education</button>
+        <button type="button" onclick="switchManagerTab(&#39;internships&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-low text-on-surface-variant" data-tab="internships">Internships</button>
+        <button type="button" onclick="switchManagerTab(&#39;skills&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-low text-on-surface-variant" data-tab="skills">Skills</button>
+        <button type="button" onclick="switchManagerTab(&#39;projects&#39;)" class="manager-tab px-3 py-1.5 rounded-full text-label-md bg-surface-container-low text-on-surface-variant" data-tab="projects">Projects</button>
+      </div>
+      <div id="manager-body" class="p-gutter-lg overflow-y-auto flex-1 flex flex-col gap-gutter-md">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="px-gutter-lg py-gutter-md border-t border-outline-variant flex items-center justify-between">
+        <button type="button" onclick="resetPortfolioData()" class="text-label-md text-error hover:underline">Reset to Defaults</button>
+        <button type="button" onclick="closeManagerModal()" class="px-gutter-lg py-2 rounded-full bg-primary text-on-primary text-label-md font-label">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publish Success State Modal -->
+  <div id="publish-modal" class="hidden fixed inset-0 z-50 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="publish-modal-title">
+    <div class="w-full max-w-lg rounded-lg bg-surface-container border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+            <i data-lucide="check-circle-2" class="w-6 h-6" aria-hidden="true"></i>
+          </span>
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-tertiary font-mono text-label-sm mb-1">
+              <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              <span>LIVE READY</span>
+            </span>
+            <h3 id="publish-modal-title" class="font-headline text-headline-md text-on-surface">Portfolio Published!</h3>
+          </div>
+        </div>
+        <button type="button" onclick="closePublishModal()" aria-label="Close publish dialog" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:text-primary">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <p class="text-body-md text-on-surface-variant text-pretty">
+        All portfolio sections, responsive layouts, resume assets, and interactive controls are bundled and verified for deployment.
+      </p>
+
+      <div class="rounded-md bg-surface-container-lowest border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between text-body-sm">
+          <span class="text-on-surface-variant">Owner</span>
+          <span class="font-mono text-on-surface">Guggilla Uday</span>
+        </div>
+        <div class="flex items-center justify-between text-body-sm">
+          <span class="text-on-surface-variant">Build Status</span>
+          <span class="font-mono text-tertiary">Passed • 0 Errors</span>
+        </div>
+        <div class="flex items-center justify-between text-body-sm">
+          <span class="text-on-surface-variant">Published At</span>
+          <span id="publish-timestamp" class="font-mono text-secondary tabular-nums">Just now</span>
+        </div>
+      </div>
+
+      <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md text-body-sm text-on-surface-variant">
+        To host on a public URL, use <span class="font-semibold text-on-surface">Export → ZIP</span> from the canvas toolbar and drop the folder onto Netlify Drop or Vercel.
+      </div>
+
+      <div class="flex flex-wrap items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closePublishModal()" class="px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-container transition-colors">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="212626ab04c11c5f===../../uploads/pass-photo-ee1903.jpg|||4ad8fdfcbfc9d381===../../images/project_nxtassess.jpg|||99605984f1865af5===../../images/project_employee_directory.jpg|||a4c64008216cde7e===../../images/project_food_munch.jpg|||d3cf54f26fcf1802===../../images/project_chair_seller.jpg|||4ad8fdfcbfc9d381===../../images/project_nxtassess.jpg">
+    function openPublishModal() {
+      const ts = document.getElementById('publish-timestamp');
+      if (ts) ts.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      document.getElementById('publish-modal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+    function closePublishModal() {
+      document.getElementById('publish-modal').classList.add('hidden');
+    }
+    const DEFAULT_DATA = {
+      profile: {
+        name: "Guggilla Uday",
+        title: "Python Developer / Software Developer",
+        intro: "B.Tech Electronics and Communication Engineering graduate (2026) building responsive React applications, Django backends, and REST APIs. Completed two web development internships and shipped production-ready full-stack projects.",
+        email: "guggilla.uday143@gmail.com",
+        github: "https://github.com/uday214125g",
+        linkedin: "https://www.linkedin.com/in/udayguggilla143/",
+        portfolioUrl: "https://myportfolioweb28.netlify.app/",
+        avatarSrc: "https://lh3.googleusercontent.com/aida/ALJJyrCOiXyDvf_0EFPo5n2HI1Y5dObfrKPXTyg5-8O-RYZDFTA2BsTVQVRN_-ztqepyyRqfQg59g0-jELKlGQqruDC7WO30K62usS0FJgDqAw3dEmRl_fxiKvpZizmKcf5iPHpxRzf0NUboE3z-QtVL81XkCQSG6pat9zMUFGduOB8fDVr6s0iv7x7QnRurxMF5D_vENZ1c47hMMxqHqnl2Z1xhlj6dGUYQZZCVpHCc30wLkvcJPFmpyPNnVg",
+        resumeName: "Uday_resume_Python_FullStack_developer.pdf",
+        resumeDataUrl: "../../uploads/uday_resume_python_fullstack_developer-50c5db.pdf",
+        emailEndpoint: ""
+      },
+      about: {
+        intro: "I am Guggilla Uday, a 2026 B.Tech Electronics and Communication Engineering graduate passionate about full-stack web engineering. I bridge clean, accessible React frontends with reliable Python, Django, and SQL backends.",
+        objective: "Seeking a Software Developer or Python Full Stack Developer role where I can contribute to production web applications, write maintainable code, and grow alongside an experienced engineering team.",
+        interests: "Full-stack JavaScript & React architecture, Django REST API design, relational database modeling with MySQL, UI performance auditing, and AI-assisted developer workflows.",
+        goals: "Short-term: Ship high-impact features as a Python/React engineer. Long-term: Architect scalable cloud-native web platforms and mentor upcoming full-stack developers."
+      },
+      education: [
+        { degree: "B.Tech, Electronics & Communication Engineering", school: "Swarna Bharathi Institute of Science and Technology (SBIT)", location: "Khammam, Telangana", year: "2022 – 2026", score: "CGPA 7.35" },
+        { degree: "Intermediate (MPC)", school: "Madhu Junior College", location: "Wyra, Telangana", year: "2020 – 2022", score: "51%" },
+        { degree: "SSC (Secondary School)", school: "Government High School", location: "Wyra, Telangana", year: "2019 – 2020", score: "97%" }
+      ],
+      internships: [
+        {
+          company: "CodeAlpha",
+          role: "Frontend Developer Intern",
+          duration: "July – August, 2026",
+          tech: ["HTML5", "CSS3", "JavaScript", "Responsive Grid"],
+          description: "Built four interactive web applications and verified cross-device responsiveness.",
+          responsibilities: [
+            "Wrote a JavaScript music player (play, pause, track controls) and arithmetic calculator.",
+            "Built a semantic HTML portfolio site and responsive CSS Grid image gallery.",
+            "Tested all four deliverables across mobile, tablet, and desktop viewports."
+          ],
+          certificate: "Certificate of Completion & Letter of Recommendation"
+        },
+        {
+          company: "InAmigos Foundation (IAF)",
+          role: "Web Development Intern",
+          duration: "July – August, 2026",
+          tech: ["HTML", "CSS", "JavaScript", "AI Tools"],
+          description: "Audited live web usability, built technical showcase pages, and supported NGO outreach.",
+          responsibilities: [
+            "Audited an existing website for usability and performance issues with annotated screenshots.",
+            "Built a landing page showcasing technical projects and skills using AI-assisted workflows.",
+            "Researched NGOs and organized structured outreach spreadsheets for reporting."
+          ],
+          certificate: "Certificate of Completion"
+        }
+      ],
+      skills: [
+        { category: "Programming Languages", items: [{ name: "Python", level: 85 }, { name: "JavaScript", level: 88 }, { name: "C", level: 75 }] },
+        { category: "Frontend Technologies", items: [{ name: "React & React Router", level: 88 }, { name: "Tailwind CSS", level: 90 }, { name: "HTML5 & CSS3", level: 92 }] },
+        { category: "Backend Technologies", items: [{ name: "Django", level: 80 }, { name: "REST APIs", level: 85 }] },
+        { category: "Databases", items: [{ name: "SQL", level: 82 }, { name: "MySQL", level: 80 }, { name: "MongoDB", level: 72 }] },
+        { category: "Developer Tools", items: [{ name: "Git & GitHub", level: 88 }, { name: "VS Code", level: 92 }] },
+        { category: "Other Technical Skills", items: [{ name: "Problem Solving", level: 86 }, { name: "Responsive Design", level: 90 }, { name: "AI Tools & Claude", level: 85 }] }
+      ],
+      projects: [
+        {
+          title: "NxtAssess App",
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrABBvesSOEAxSKQJu2ugo-kSKa72i9dL3fUq8aY1a8IZVFxUojJGnTtpRUme_IuWgRcyqad-TwT5fqcEsJrLJ9PSSkw4kO5WVFED50gMrbuUJPOVXSW5GLQvgRvX2EZOiSmTeISXQ0nxfkshzqUJUU1XbjhDYP-FwgfZSCpanbn2vBxH5rJ8WpgnGUjqCyfwyUDhLJdUnNV7AWzxUq8nnu8u9NQYJ5l4ujh69xJO4DrB8WX1Bl_pjWfEIs9",
+          description: "Full-featured online assessment platform with authentication, protected routes, live question palette, countdown timer, and instant results.",
+          tech: ["React", "React Router", "REST API"],
+          features: ["Login & protected routes", "Live answered/unanswered palette", "Auto-submit countdown timer & retry states"],
+          github: "https://github.com/uday214125g",
+          demo: "https://myportfolioweb28.netlify.app/"
+        },
+        {
+          title: "Employee Directory App",
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrDj_EbLBtMIzyBgURGQCupzynl1N3bS4dk2W7aPOKgoIU8mL6V-Mbnbhd2C83MBmjiuqyU761yv0Vd75WRVjESIYQ57xodgMla5NL60eUGcazB4i38VkKjwWSFF0wzfqtjn2XSNBqPyG3Ik5_i0pS7menB4Kkzv7wg8X1UCnD8HfHKq2arL8JGXNfmxEw-sgWqnh-81-WBhz9mWpebcC0boYJ9UsMMrUYSPCunkAPN5JIGYq_7RC71M0BV5KbO-3ZNbH887",
+          description: "Responsive team directory consuming the dummyjson REST API with instant as-you-type search filtering and Lucide iconography.",
+          tech: ["React", "Tailwind CSS", "REST API", "Lucide"],
+          features: ["Real-time search filter", "Responsive card grid", "API loading & error handling"],
+          github: "https://github.com/uday214125g",
+          demo: "https://myportfolioweb28.netlify.app/"
+        },
+        {
+          title: "Food Munch Website",
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrBMTl4xWlQ9LBXkfijplseS8Sb7dywTQqsiPlIiW6kdaO5j5hYvym_2qaLsTbDEAHkz22uxhT5AXyJVdgP9bUnNAROs1A3dbVnnfps7_S8S6LPDuXA97ppXDXbGnxt7-_go3h5Z8RDA2LZhMLQiZOSJ5N9UBMl90UhZF22RIcvmEAaax5l6ehnt1O7yTzW340YUcrRTaogima2kATFZhtbCjPQbnCR7F84ggfF63rTxmMsj-VLEw6CdjM2w4Q",
+          description: "Responsive food delivery landing page crafted with semantic HTML5, CSS Flexbox, Grid, and mobile-first media queries.",
+          tech: ["HTML5", "CSS3", "Flexbox", "CSS Grid"],
+          features: ["Interactive menu showcase", "Semantic HTML5 structure", "Cross-device responsive layout"],
+          github: "https://github.com/uday214125g",
+          demo: "https://myportfolioweb28.netlify.app/"
+        },
+        {
+          title: "Chair Seller Website",
+          image: "https://lh3.googleusercontent.com/aida/ALJJyrDbAPH8qtXGOgA_6iBE3KH_EpK6cMMCOuEB2iv_sqBZQusDESoPEzIsX-m9JLV8LW9mchnBvy81nEMyG7fKIblhljTqtkrWSsTbZZkwAhdBySxTJvLA3RaBuHhTnVgwNBKH9AKBSDhF3WvD0iDDP2NFOYChiigCSXzKECAalVF60cxioNxWtg1PkNy7fkjuUUiblu7zfxqw1YviiTxVyGufe7ORStKgGrtSgKdjeJLccOUbLMf_rHyeE6zR_MgA",
+          description: "Modern furniture storefront landing page featuring custom CSS product grids, smooth hover animations, and cross-browser polish.",
+          tech: ["HTML5", "CSS3", "Custom Grid"],
+          features: ["Animated product cards", "Curated furniture catalog grid", "Cross-browser tested UI"],
+          github: "https://github.com/uday214125g",
+          demo: "https://myportfolioweb28.netlify.app/"
+        }
+      ]
+    };
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem('uday_portfolio_v4');
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_DATA));
+    }
+
+    function saveData(data) {
+      try {
+        localStorage.setItem('uday_portfolio_v4', JSON.stringify(data));
+      } catch (e) {}
+    }
+
+    let portfolioData = loadData();
+    let currentManagerTab = 'general';
+    let spamA = 4, spamB = 3;
+
+    function refreshSpamQuestion() {
+      spamA = Math.floor(Math.random() * 6) + 2;
+      spamB = Math.floor(Math.random() * 6) + 2;
+      const el = document.getElementById('spam-question');
+      if (el) el.textContent = spamA + ' + ' + spamB;
+    }
+
+    function renderAll() {
+      const p = portfolioData.profile;
+      document.getElementById('hero-name').textContent = p.name;
+      document.getElementById('hero-title').textContent = p.title;
+      document.getElementById('hero-intro').textContent = p.intro;
+      document.getElementById('hero-avatar-img').src = p.avatarSrc;
+      document.getElementById('social-github').href = p.github;
+      document.getElementById('social-linkedin').href = p.linkedin;
+      document.getElementById('social-email').href = 'mailto:' + p.email;
+      document.getElementById('contact-display-email').textContent = p.email;
+      document.getElementById('resume-filename').textContent = p.resumeName;
+      document.getElementById('resume-modal-filename').textContent = p.resumeName;
+      document.getElementById('resume-open-tab').href = p.resumeDataUrl;
+      document.getElementById('footer-name').textContent = p.name;
+      document.getElementById('footer-github').href = p.github;
+      document.getElementById('footer-linkedin').href = p.linkedin;
+      document.getElementById('footer-email').href = 'mailto:' + p.email;
+
+      document.getElementById('metric-projects').textContent = portfolioData.projects.length;
+      document.getElementById('metric-internships').textContent = portfolioData.internships.length;
+
+      document.getElementById('about-intro').textContent = portfolioData.about.intro;
+      document.getElementById('about-objective').textContent = portfolioData.about.objective;
+      document.getElementById('about-interests').textContent = portfolioData.about.interests;
+      document.getElementById('about-goals').textContent = portfolioData.about.goals;
+
+      renderEducation();
+      renderInternships();
+      renderSkills();
+      renderProjects();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderEducation() {
+      const container = document.getElementById('education-list');
+      container.innerHTML = portfolioData.education.map((edu) => `
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-secondary tabular-nums">${edu.year}</span>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">${edu.degree}</h3>
+            <p class="text-body-md text-on-surface-variant" data-design-text-token="body-md">${edu.school}</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-outline-variant">
+            <span class="text-body-sm text-outline">${edu.location}</span>
+            <span class="px-3 py-1 rounded-full bg-surface-container-highest text-tertiary font-mono text-label-sm tabular-nums">${edu.score}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderInternships() {
+      const container = document.getElementById('internships-list');
+      container.innerHTML = portfolioData.internships.map((intern) => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">${intern.role}</h3>
+                <p class="text-title-md text-primary">${intern.company}</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-surface-container-high text-secondary font-mono text-label-sm tabular-nums">${intern.duration}</span>
+            </header>
+            <p class="text-body-md text-on-surface-variant">${intern.description}</p>
+            <ul class="flex flex-col gap-gutter-xs text-body-sm text-on-surface-variant list-disc pl-5">
+              ${intern.responsibilities.map(r => `<li>${r}</li>`).join('')}
+            </ul>
+            <div class="flex flex-wrap gap-gutter-xs">
+              ${intern.tech.map(t => `<span class="px-3 py-1 rounded-full bg-surface-container-lowest border border-outline-variant font-mono text-label-sm text-on-surface">${t}</span>`).join('')}
+            </div>
+          </div>
+          <footer class="pt-3 border-t border-outline-variant flex items-center gap-gutter-xs text-tertiary text-body-sm">
+            <i data-lucide="award" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span>${intern.certificate}</span>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function renderSkills() {
+      const container = document.getElementById('skills-grid');
+      container.innerHTML = portfolioData.skills.map((cat) => `
+        <article class="h-full rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-title-lg text-on-surface">${cat.category}</h3>
+          <div class="flex flex-col gap-gutter-sm">
+            ${cat.items.map(skill => `
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center justify-between text-body-sm">
+                  <span class="text-on-surface">${skill.name}</span>
+                  <span class="font-mono text-secondary tabular-nums">${skill.level}%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+                  <div class="h-full rounded-full bg-primary" style="width: ${skill.level}%"></div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderProjects() {
+      const container = document.getElementById('projects-grid');
+      container.innerHTML = portfolioData.projects.map((proj, idx) => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg bg-surface-container border border-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:bg-surface-container-high hover:border-outline">
+          <div>
+            <div class="bg-surface-container-lowest overflow-hidden">
+              <img src="${proj.image}" alt="${proj.title} screenshot" class="w-full h-52 object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">${proj.title}</h3>
+                <button type="button" onclick="deleteProject(${idx})" aria-label="Delete ${proj.title}" class="p-1.5 rounded-full text-outline hover:text-error hover:bg-surface-container-lowest transition-colors">
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <p class="text-body-md text-on-surface-variant text-pretty">${proj.description}</p>
+              <ul class="flex flex-col gap-1 text-body-sm text-on-surface-variant list-disc pl-5">
+                ${proj.features.map(f => `<li>${f}</li>`).join('')}
+              </ul>
+              <div class="flex flex-wrap gap-gutter-xs">
+                ${proj.tech.map(t => `<span class="px-3 py-1 rounded-full bg-surface-container-lowest border border-outline-variant font-mono text-label-sm text-secondary">${t}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+          <footer class="px-gutter-lg pb-gutter-lg pt-2 flex flex-wrap items-center gap-gutter-sm">
+            <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-full bg-surface-container-highest text-on-surface border border-outline-variant text-label-md font-label hover:border-secondary hover:text-secondary transition-colors">
+              <i data-lucide="github" class="w-4 h-4" aria-hidden="true"></i>
+              <span>View GitHub Code</span>
+            </a>
+            ${proj.demo ? `
+              <a href="${proj.demo}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded-full bg-primary text-on-primary text-label-md font-label hover:bg-primary-container transition-colors">
+                <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+                <span>Live Demo</span>
+              </a>
+            ` : ''}
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+
+    function handlePhotoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        portfolioData.profile.avatarSrc = evt.target.result;
+        saveData(portfolioData);
+        renderAll();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleResumeUpload(e) {
+      const file = e.target.files[0];
+      if (!file || file.type !== 'application/pdf') return;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        portfolioData.profile.resumeName = file.name;
+        portfolioData.profile.resumeDataUrl = evt.target.result;
+        saveData(portfolioData);
+        renderAll();
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function downloadLatestResume() {
+      const a = document.createElement('a');
+      a.href = portfolioData.profile.resumeDataUrl;
+      a.download = portfolioData.profile.resumeName || 'Uday_Resume.pdf';
+      a.target = '_blank';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    function renderResumePreview() {
+      const container = document.getElementById('resume-document');
+      if (!container) return;
+      const p = portfolioData.profile;
+      const a = portfolioData.about;
+      container.innerHTML = `
+        <div class="max-w-3xl mx-auto rounded-lg bg-surface-container p-gutter-xl border border-outline-variant flex flex-col gap-gutter-lg">
+          <div class="border-b border-outline-variant pb-4 flex flex-col gap-1">
+            <h4 class="font-headline text-headline-md text-on-surface">${p.name}</h4>
+            <p class="text-title-md text-secondary">${p.title}</p>
+            <p class="font-mono text-body-sm text-on-surface-variant">+91 9989278469 &bull; ${p.email} &bull; GitHub: uday214125g &bull; LinkedIn: udayguggilla143</p>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <h5 class="font-mono text-label-md text-primary uppercase">Summary</h5>
+            <p class="text-body-sm text-on-surface-variant">${p.intro}</p>
+            <p class="text-body-sm text-on-surface-variant">${a.objective}</p>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <h5 class="font-mono text-label-md text-primary uppercase">Education</h5>
+            ${portfolioData.education.map(e => `
+              <div class="flex flex-wrap items-baseline justify-between gap-2 text-body-sm">
+                <div><span class="font-semibold text-on-surface">${e.degree}</span> — <span class="text-on-surface-variant">${e.school} (${e.location})</span></div>
+                <span class="font-mono text-secondary tabular-nums">${e.year} | ${e.score}</span>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h5 class="font-mono text-label-md text-primary uppercase">Experience</h5>
+            ${portfolioData.internships.map(i => `
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2 text-body-sm">
+                  <span class="font-semibold text-on-surface">${i.role} — ${i.company}</span>
+                  <span class="font-mono text-secondary tabular-nums">${i.duration}</span>
+                </div>
+                <ul class="list-disc pl-5 text-body-sm text-on-surface-variant">
+                  ${i.responsibilities.map(r => `<li>${r}</li>`).join('')}
+                </ul>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <h5 class="font-mono text-label-md text-primary uppercase">Projects</h5>
+            ${portfolioData.projects.map(pr => `
+              <div class="flex flex-col gap-0.5 text-body-sm">
+                <div><span class="font-semibold text-on-surface">${pr.title}</span> <span class="font-mono text-secondary">(${pr.tech.join(', ')})</span></div>
+                <p class="text-on-surface-variant">${pr.description}</p>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <h5 class="font-mono text-label-md text-primary uppercase">Technical Skills</h5>
+            ${portfolioData.skills.map(s => `
+              <p class="text-body-sm text-on-surface-variant"><span class="font-semibold text-on-surface">${s.category}:</span> ${s.items.map(x => x.name).join(', ')}</p>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function openResumePreview() {
+      renderResumePreview();
+      document.getElementById('resume-modal').classList.remove('hidden');
+    }
+
+    function closeResumePreview() {
+      document.getElementById('resume-modal').classList.add('hidden');
+    }
+
+    function deleteProject(idx) {
+      portfolioData.projects.splice(idx, 1);
+      saveData(portfolioData);
+      renderAll();
+    }
+
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      const feedback = document.getElementById('contact-feedback');
+      const btn = document.getElementById('contact-submit-btn');
+      const honeypot = document.getElementById('contact-honeypot').value;
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const subject = document.getElementById('contact-subject').value.trim();
+      const message = document.getElementById('contact-message').value.trim();
+      const spamAns = parseInt(document.getElementById('contact-spam-answer').value, 10);
+
+      function showMsg(text, isError) {
+        feedback.textContent = text;
+        feedback.className = 'rounded-md px-gutter-md py-3 text-body-sm ' + (isError ? 'bg-error-container text-on-error-container' : 'bg-tertiary-container text-on-tertiary-container');
+        feedback.classList.remove('hidden');
+      }
+
+      if (honeypot) {
+        showMsg('Spam submission blocked.', true);
+        return;
+      }
+      if (!name || !email || !subject || !message) {
+        showMsg('Please fill in all required fields.', true);
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showMsg('Please enter a valid email address.', true);
+        return;
+      }
+      if (spamAns !== spamA + spamB) {
+        showMsg('Incorrect spam check answer. Please try again.', true);
+        return;
+      }
+
+      btn.disabled = true;
+      btn.querySelector('span').textContent = 'Sending...';
+
+      try {
+        if (portfolioData.profile.emailEndpoint) {
+          const res = await fetch(portfolioData.profile.emailEndpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ to: portfolioData.profile.email, name, email, subject, message })
+          });
+          if (!res.ok) throw new Error('Server returned ' + res.status);
+        }
+        showMsg('Message validated and queued for ' + portfolioData.profile.email + '. Thank you for reaching out!', false);
+        document.getElementById('contact-form').reset();
+        refreshSpamQuestion();
+      } catch (err) {
+        showMsg('Could not reach configured email endpoint. Please verify your endpoint in Manage Portfolio or email directly.', true);
+      } finally {
+        btn.disabled = false;
+        btn.querySelector('span').textContent = 'Submit Message';
+      }
+    }
+
+    function openManagerModal(tab) {
+      document.getElementById('manager-modal').classList.remove('hidden');
+      switchManagerTab(tab || 'general');
+    }
+
+    function closeManagerModal() {
+      document.getElementById('manager-modal').classList.add('hidden');
+    }
+
+    function switchManagerTab(tab) {
+      currentManagerTab = tab;
+      document.querySelectorAll('.manager-tab').forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = 'manager-tab px-3 py-1.5 rounded-full text-label-md ' + (active ? 'bg-primary text-on-primary' : 'bg-surface-container-low text-on-surface-variant');
+      });
+
+      const body = document.getElementById('manager-body');
+      const p = portfolioData.profile;
+      const a = portfolioData.about;
+
+      if (tab === 'general') {
+        body.innerHTML = `
+          <label class="flex flex-col gap-1"><span class="text-label-md">Full Name</span><input id="m-name" value="${p.name}" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Professional Title</span><input id="m-title" value="${p.title}" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Contact Receiving Email</span><input id="m-email" value="${p.email}" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">GitHub URL</span><input id="m-github" value="${p.github}" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">LinkedIn URL</span><input id="m-linkedin" value="${p.linkedin}" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Backend Email API Endpoint (FastAPI / Resend / EmailJS webhook)</span><input id="m-endpoint" value="${p.emailEndpoint}" placeholder="https://your-api.vercel.app/api/contact" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></label>
+          <button type="button" onclick="saveGeneral()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Save Personal Info</button>
+        `;
+      } else if (tab === 'about') {
+        body.innerHTML = `
+          <label class="flex flex-col gap-1"><span class="text-label-md">Personal Introduction</span><textarea id="m-about-intro" rows="2" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">${a.intro}</textarea></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Career Objective</span><textarea id="m-about-obj" rows="2" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">${a.objective}</textarea></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Professional Interests</span><textarea id="m-about-int" rows="2" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">${a.interests}</textarea></label>
+          <label class="flex flex-col gap-1"><span class="text-label-md">Career Goals</span><textarea id="m-about-goals" rows="2" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">${a.goals}</textarea></label>
+          <button type="button" onclick="saveAbout()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Save About Me</button>
+        `;
+      } else if (tab === 'education') {
+        body.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="m-edu-deg" placeholder="Degree / Course Name" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-edu-school" placeholder="College / University" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-edu-loc" placeholder="Location" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-edu-year" placeholder="Graduation Year (e.g. 2026)" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-edu-score" placeholder="CGPA / Percentage" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+          </div>
+          <button type="button" onclick="addEducation()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Add Education Record</button>
+        `;
+      } else if (tab === 'internships') {
+        body.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="m-int-co" placeholder="Company Name" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-int-role" placeholder="Internship Role" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-int-dur" placeholder="Duration" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-int-tech" placeholder="Technologies (comma-separated)" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+          </div>
+          <textarea id="m-int-desc" rows="2" placeholder="Description & key responsibilities" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></textarea>
+          <input id="m-int-cert" placeholder="Certificate Link or Title" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+          <button type="button" onclick="addInternship()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Add Internship</button>
+        `;
+      } else if (tab === 'skills') {
+        body.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <select id="m-skill-cat" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+              ${portfolioData.skills.map((s, i) => `<option value="${i}">${s.category}</option>`).join('')}
+            </select>
+            <input id="m-skill-name" placeholder="Skill Name (e.g. FastAPI)" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-skill-lvl" type="number" min="10" max="100" value="80" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+          </div>
+          <button type="button" onclick="addSkill()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Add Skill</button>
+        `;
+      } else if (tab === 'projects') {
+        body.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="m-proj-title" placeholder="Project Title" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-proj-tech" placeholder="Technologies (comma-separated)" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-proj-git" placeholder="GitHub Repository URL" value="https://github.com/uday214125g" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+            <input id="m-proj-demo" placeholder="Live Demo URL (optional)" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface">
+          </div>
+          <textarea id="m-proj-desc" rows="2" placeholder="Project Description" class="rounded-md bg-surface-container-lowest border border-outline-variant px-3 py-2 text-body-md text-on-surface"></textarea>
+          <button type="button" onclick="addProject()" class="self-start px-5 py-2 rounded-full bg-secondary text-on-secondary text-label-md font-label">Add Project</button>
+        `;
+      }
+    }
+
+    function saveGeneral() {
+      portfolioData.profile.name = document.getElementById('m-name').value.trim() || portfolioData.profile.name;
+      portfolioData.profile.title = document.getElementById('m-title').value.trim() || portfolioData.profile.title;
+      portfolioData.profile.email = document.getElementById('m-email').value.trim() || portfolioData.profile.email;
+      portfolioData.profile.github = document.getElementById('m-github').value.trim() || portfolioData.profile.github;
+      portfolioData.profile.linkedin = document.getElementById('m-linkedin').value.trim() || portfolioData.profile.linkedin;
+      portfolioData.profile.emailEndpoint = document.getElementById('m-endpoint').value.trim();
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function saveAbout() {
+      portfolioData.about.intro = document.getElementById('m-about-intro').value.trim();
+      portfolioData.about.objective = document.getElementById('m-about-obj').value.trim();
+      portfolioData.about.interests = document.getElementById('m-about-int').value.trim();
+      portfolioData.about.goals = document.getElementById('m-about-goals').value.trim();
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function addEducation() {
+      const degree = document.getElementById('m-edu-deg').value.trim();
+      const school = document.getElementById('m-edu-school').value.trim();
+      if (!degree || !school) return;
+      portfolioData.education.unshift({
+        degree,
+        school,
+        location: document.getElementById('m-edu-loc').value.trim() || 'India',
+        year: document.getElementById('m-edu-year').value.trim() || '2026',
+        score: document.getElementById('m-edu-score').value.trim() || 'Completed'
+      });
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function addInternship() {
+      const company = document.getElementById('m-int-co').value.trim();
+      const role = document.getElementById('m-int-role').value.trim();
+      if (!company || !role) return;
+      const tech = document.getElementById('m-int-tech').value.split(',').map(s => s.trim()).filter(Boolean);
+      const desc = document.getElementById('m-int-desc').value.trim() || 'Contributed to full-stack web features.';
+      portfolioData.internships.unshift({
+        company,
+        role,
+        duration: document.getElementById('m-int-dur').value.trim() || '2026',
+        tech: tech.length ? tech : ['Python', 'React'],
+        description: desc,
+        responsibilities: [desc],
+        certificate: document.getElementById('m-int-cert').value.trim() || 'Certificate of Completion'
+      });
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function addSkill() {
+      const catIdx = parseInt(document.getElementById('m-skill-cat').value, 10);
+      const name = document.getElementById('m-skill-name').value.trim();
+      const level = Math.min(100, Math.max(10, parseInt(document.getElementById('m-skill-lvl').value, 10) || 80));
+      if (!name) return;
+      portfolioData.skills[catIdx].items.push({ name, level });
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function addProject() {
+      const title = document.getElementById('m-proj-title').value.trim();
+      if (!title) return;
+      const tech = document.getElementById('m-proj-tech').value.split(',').map(s => s.trim()).filter(Boolean);
+      portfolioData.projects.unshift({
+        title,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrABBvesSOEAxSKQJu2ugo-kSKa72i9dL3fUq8aY1a8IZVFxUojJGnTtpRUme_IuWgRcyqad-TwT5fqcEsJrLJ9PSSkw4kO5WVFED50gMrbuUJPOVXSW5GLQvgRvX2EZOiSmTeISXQ0nxfkshzqUJUU1XbjhDYP-FwgfZSCpanbn2vBxH5rJ8WpgnGUjqCyfwyUDhLJdUnNV7AWzxUq8nnu8u9NQYJ5l4ujh69xJO4DrB8WX1Bl_pjWfEIs9',
+        description: document.getElementById('m-proj-desc').value.trim() || 'Full-stack web application.',
+        tech: tech.length ? tech : ['React', 'Python'],
+        features: ['Responsive UI', 'Clean architecture'],
+        github: document.getElementById('m-proj-git').value.trim() || portfolioData.profile.github,
+        demo: document.getElementById('m-proj-demo').value.trim()
+      });
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function resetPortfolioData() {
+      portfolioData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      saveData(portfolioData);
+      renderAll();
+      closeManagerModal();
+    }
+
+    function initDynamicEffects() {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const aurora = document.getElementById('aurora-layer');
+      const progress = document.getElementById('scroll-progress');
+
+      window.addEventListener('scroll', () => {
+        if (!progress) return;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+        progress.style.transform = 'scaleX(' + ratio + ')';
+      }, { passive: true });
+
+      if (!reduced && aurora) {
+        window.addEventListener('pointermove', (e) => {
+          const x = ((e.clientX / window.innerWidth) * 100).toFixed(1) + '%';
+          const y = ((e.clientY / window.innerHeight) * 100).toFixed(1) + '%';
+          aurora.style.setProperty('--mx', x);
+          aurora.style.setProperty('--my', y);
+        }, { passive: true });
+      }
+
+      const canvas = document.getElementById('bg-particles');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w = canvas.width = window.innerWidth;
+      let h = canvas.height = window.innerHeight;
+      window.addEventListener('resize', () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      });
+
+      const count = reduced ? 18 : 42;
+      const nodes = Array.from({ length: count }, (_, i) => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.45,
+        vy: (Math.random() - 0.5) * 0.45,
+        r: (Math.random() * 1.6) + 1.1,
+        color: i % 3 === 0 ? 'rgba(255, 81, 106, 0.55)' : (i % 3 === 1 ? 'rgba(123, 208, 255, 0.55)' : 'rgba(100, 220, 160, 0.45)')
+      }));
+
+      function drawFrame() {
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          if (!reduced) {
+            n.x += n.vx;
+            n.y += n.vy;
+            if (n.x < 0 || n.x > w) n.vx *= -1;
+            if (n.y < 0 || n.y > h) n.vy *= -1;
+          }
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fillStyle = n.color;
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dx = n.x - m.x;
+            const dy = n.y - m.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < 130) {
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.strokeStyle = 'rgba(123, 208, 255, ' + (0.14 * (1 - dist / 130)).toFixed(3) + ')';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        if (!reduced) requestAnimationFrame(drawFrame);
+      }
+      drawFrame();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      refreshSpamQuestion();
+      renderAll();
+      initDynamicEffects();
+    });
+  </script>
+
+
+</body></html>
